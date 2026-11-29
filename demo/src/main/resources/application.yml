@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+  data:
+    mongodb:
+      uri: ${SPRING_DATA_MONGODB_URI}
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-ms: 604800000   # 7 days
